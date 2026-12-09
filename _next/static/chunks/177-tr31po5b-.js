@@ -565,7 +565,7 @@ void main() {
     vec3 lightDir = normalize(vec3(-0.42 + 0.24 * sin(uTime * 0.23) + uTilt.x * 0.22, -0.5 + 0.12 * cos(uTime * 0.19) + uTilt.y * 0.16, 0.76));
     float diffuse = max(dot(n, lightDir), 0.0);
     float shade = 0.56 + 0.5 * diffuse;
-    shade *= 1.0 + weave * 0.04 * grain + slub * (0.065 + 0.05 * fCream + 0.03 * fCoal) * uDetail;
+    shade *= 1.0 + weave * 0.04 * grain + slub * (0.065 + 0.015 * fCream + 0.03 * fCoal) * uDetail;
     // В ложбинах складок темнее — так видно, что ткань лежит, а не нарисована.
     shade *= 0.91 + 0.09 * smoothstep(-0.2, 1.1, h);
     vec3 base = COAL * fCoal + ROSE * fRose + CREAM * fCream;
