@@ -4,4 +4,4 @@
 :HL["/softly/_next/static/chunks/2z2qakshn4y_s.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"en","h":96,"c":"$Q2"}]]
-0:{"b":"XNIr0yw7p03r1EgfDb1Cq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"nHk_BbIM1V81u_HdFaXwl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
