@@ -525,7 +525,8 @@ void main() {
     vec3 lightDir = normalize(vec3(-0.42 + 0.24 * sin(uTime * 0.23) + uTilt.x * 0.22, -0.5 + 0.12 * cos(uTime * 0.19) + uTilt.y * 0.16, 0.76));
     float diffuse = max(dot(n, lightDir), 0.0);
     // Светлое полотно отражает больше: складки на нём мягче, без серых пятен.
-    float shade = mix(0.6 + 0.46 * diffuse, 0.84 + 0.2 * diffuse, fCream);
+    // Дневной лён — тоже светлое полотно.
+    float shade = mix(0.6 + 0.46 * diffuse, 0.84 + 0.2 * diffuse, min(1.0, fCream + fCoal * uDay));
     // Просветы между нитями темнее, гребни светлее.
     shade *= 1.0 + (weave.z - 0.6) * (0.2 - 0.07 * fCream - 0.07 * fRose) * grain;
     // Основа и уток лежат под разным углом и отражают свет по-разному —
